@@ -1,4 +1,4 @@
-![alt](url)Welcome to the ABc-movie- wiki!
+[text](url)![alt](url)Welcome to the ABc-movie- wiki!
 <!DOCTYPE html>
 <html lang="hi">
 <head>
